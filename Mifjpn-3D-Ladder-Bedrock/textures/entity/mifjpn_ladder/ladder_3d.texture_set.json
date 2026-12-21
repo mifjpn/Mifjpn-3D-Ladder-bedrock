@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "ladder_3d",
+    "metalness_emissive_roughness": "ladder_3d_mer",
+    "normal": "ladder_3d_normal"
+  }
+}
