@@ -8,8 +8,6 @@
 
 Procedural **3D Attachable Handheld Timber Ladder & 128x128 Roasted-Cedar / Wrought-Iron 3D-Relief Block PBR Overlay (`Mifjpn-3D-Ladder-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者モデルを使用せず、手斧仕上げの微妙な段差・傾き揺らぎと自然な色むら（焙煎シダー＆古材チェスナット調＋錬鉄リベット留め）を備えた 128x128 立体法線ハシゴブロック PBR（`_normal` / `_mer`）および、1人称・3人称の手持ち 3D Attachable ハシゴジオメトリを `NumPy` + `Pillow` から自動合成するオーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -28,9 +26,6 @@ Procedural **3D Attachable Handheld Timber Ladder & 128x128 Roasted-Cedar / Wrou
 | :--- | :--- |
 | **`Mifjpn-3D-Ladder-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D attachable & 128x 3D-relief PBR ladder overlay |
 | `Mifjpn-3D-Ladder-Bedrock/` | Unpacked block PBR, 3D handheld `.geo.json`, attachable, animations & `pack_icon.png` |
-| `ladder_solver.py` | Periodic noise perturbation, Gaussian kernel & DirectX (`-Y`) normal/MER serializer |
-| `ladder_assets.py` | Mottled roasted-cedar timber synthesizer, 128x block PBR, 3D handheld ladder & `pack_icon.png` |
-| `build_ladder_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
